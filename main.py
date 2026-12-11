@@ -1,7 +1,7 @@
 import mymath
 
 while True:
-    print("\n===== MATHEMATICAL OPERATIONS =====")
+    print("\n==== MATHEMATICAL OPERATIONS ====")
     print("1. Factorial")
     print("2. Check Prime Number")
     print("3. Reverse a Number")
