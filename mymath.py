@@ -1,4 +1,4 @@
-# Q3-Creating a Python Module
+# Q3-Creating Python Module
 
 # Function to calculate factorial
 def factorial(n):
