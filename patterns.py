@@ -1,5 +1,5 @@
 print("MULTIPLICATION TABLES FROM 1 TO 10")
-print("------------------------------------")
+print("----------------------------------")
 
 # Outer loop for multiplication tables
 for i in range(1, 11):
